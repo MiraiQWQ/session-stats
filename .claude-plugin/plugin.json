@@ -1,0 +1,1 @@
+{ "name": "session-stats", "version": "0.1.0", "description": "会话统计面板：轮次、Token、费用、吞吐速度、缓存命中率、模型/工具用时", "types": "./types/index.d.ts" }

@@ -1,0 +1,5 @@
+{
+  "name": "session-stats",
+  "owner": { "name": "MiraiQWQ" },
+  "plugins": [{ "name": "session-stats", "source": "./" }]
+}
